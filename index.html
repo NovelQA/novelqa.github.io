@@ -6,8 +6,8 @@
 
 
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="EVOUNA">
-  <meta name="author" content="">
+  <meta name="description" content="NovelQA benchmarks long-context understanding with questions grounded in full-length novels.">
+  <meta name="author" content="NovelQA">
   <title>NovelQA</title>
 
   <!-- Bootstrap core CSS -->
@@ -22,42 +22,54 @@
   <!-- Custom styles for this template -->
   <link href="./style/clean-blog.min.css" rel="stylesheet">
   <link href="./style/bird.css" rel="stylesheet">
+  <link href="./style/novelqa-refresh.css" rel="stylesheet">
 
 </head>
 
 <body>
   <header class="masthead" id="header-color">
-    <div style="background-color: #12274f; text-align: left;">
-      <img style="margin-top: 5px; padding: 15px;" height="70px" src="./logo/westlake.png">
-      <!-- <img style="margin-top: 5px; padding: 15px;" height="70px" src="./logo/amazon.png"> -->
-    </div>
-    <div class="container">
-      <div class="row">
-        <div class="col-lg-10 col-md-12 mx-auto">
-          <div class="row site-heading flex-box">
-            <div class="col-lg-9">
-              <div class="align-middle">
-                <h1 id="bird-title">
-                  NovelQA
-                </h1>
-                <span class="subheading" id="caption">A Benchmark for Long-Range Novel Question Answering</span>
-              </div>
-            </div>
-          </div>
+    <nav class="topbar" aria-label="Main navigation">
+      <a class="brand" href="#top"><img src="./logo/westlake.png" alt="Westlake University"><span>NovelQA</span></a>
+      <div class="top-links">
+        <a href="#leaderboards">Leaderboards</a>
+        <a href="#illustration">Dataset</a>
+        <a href="https://arxiv.org/abs/2403.12766" target="_blank" rel="noopener">Paper</a>
+        <a class="nav-access" href="https://huggingface.co/datasets/NovelQA/NovelQA#request-full-accesss" target="_blank" rel="noopener">Request full access <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+    <div class="hero-wrap" id="top">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-content">
+        <span class="eyebrow">LONG-CONTEXT EVALUATION</span>
+        <h1 id="bird-title">NovelQA</h1>
+        <p class="subheading" id="caption">A benchmark for understanding stories at novel scale.</p>
+        <p class="hero-copy">Measure whether language models can retrieve details, connect events across chapters, and reason over complete novels.</p>
+        <div class="hero-actions">
+          <a class="action-primary" href="https://huggingface.co/datasets/NovelQA/NovelQA" target="_blank" rel="noopener">Explore the dataset <span aria-hidden="true">↗</span></a>
+          <a class="action-secondary" href="https://arxiv.org/abs/2403.12766" target="_blank" rel="noopener">Read the paper</a>
         </div>
       </div>
+      <div class="hero-art" aria-hidden="true"><div class="book book-back"></div><div class="book book-mid"></div><div class="book book-front"><span>Novel<br>QA</span><i></i></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div></div>
     </div>
   </header>
 
   <!-- Main Content -->
   <div class="container" id="main">
+    <section class="resource-strip" aria-label="NovelQA at a glance">
+      <div><strong>89</strong><span>novels</span></div>
+      <div><strong>2,305</strong><span>question–answer pairs</span></div>
+      <div><strong>200K+</strong><span>average input tokens</span></div>
+      <a class="full-access-card" href="https://huggingface.co/datasets/NovelQA/NovelQA#request-full-accesss" target="_blank" rel="noopener">
+        <span class="access-icon" aria-hidden="true">↗</span><span><strong>Need answers &amp; evidence?</strong><small>Request full dataset access on Hugging Face</small></span>
+      </a>
+    </section>
     <div class="row">
       <div class="col-lg-4">
         <div class="list-group">
           <div class="list-group-item" id="introduction">
             <h4>About NovelQA</h4>
             <p>
-            <!-- This paper introduces  ... This dataset utilizes ... -->
+              NovelQA evaluates long-context language models on questions grounded in complete English novels. Its questions target minor details and evidence that spans multiple chapters, making it a test of deep retrieval and narrative understanding.
             </p>
             <div id="button-group">
               <div class="button-row">
@@ -65,13 +77,6 @@
                   <button type="button" class="btn btn-a">Paper</button>
                 </a>
               </div>
-              <!-- <div class="button-row">
-                <a href="" target="_blank">
-                  <button type="button" class="btn btn-a">
-                    Code
-                  </button>
-                </a>
-              </div> -->
             </div>
           </div>
           <style>  
@@ -117,24 +122,6 @@
                 </a>
               </div>
             </div>
-          </div>
-          <div class="list-group-item" id="news">
-            <h4>News</h4>
-<!--             
-            <div class="scroll-container">  
-              <div class="card card-outline-secondary mb-4" style="text-align: left;">  
-                  <div class="card-header">  
-                        News  
-                      </div>
-                    
-                  <div class="card-body" style="background-color: #F1F6F9;">  
-                      <ul style="padding-left: 0;">
-                          <li style="list-style-type: none;"><span style="background-color: #22A699; color: white; padding: 2px 4px; border-radius: 5px;"><strong style="color: #FFE7CE">Nov, 2023:</strong></span> Our paper *NovelQA* has been accepted for ...</li>
-                          </li>  
-                      </ul>  
-                  </div>  
-              </div>  
-            </div> -->
           </div>
           <div class="list-group-item" id="illustration">
             <h4>Data Description</h4>
@@ -234,7 +221,7 @@
         </div>
       </div>
 
-      <div class="col-lg-8">
+      <div class="col-lg-8" id="leaderboards">
         
         <div class="card card-outline-secondary">
           <div class="card-header">
